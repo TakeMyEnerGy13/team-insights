@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="color-scheme" content="light">
+<title>Каталог команды</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='11' fill='%2317191c'/%3E%3Cpath d='M10 28V18M20 28V10M30 28V15' stroke='white' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E">
+<style id="access-design">
+*{box-sizing:border-box}
+body{margin:0;color:#17191c;background:white;font:500 1rem/1.48 "Segoe UI Variable Text","Segoe UI",system-ui,sans-serif}
+main{min-height:100vh;min-height:100svh;display:grid;place-items:center;padding:32px 18px}
+section{width:min(100%,440px);padding:10px;border:1px solid #17191c26;border-radius:32px;box-shadow:0 28px 60px -24px #192b5129,0 8px 26px -16px #13294d19}
+.art{border-radius:23px;background:radial-gradient(ellipse at 9% 22%,#bceaff,transparent 58%),radial-gradient(ellipse at 97% 86%,#a7f3e5,transparent 65%),linear-gradient(123deg,#e1e8ff,#d9d4ff 76%);overflow:hidden;position:relative;display:grid;place-items:center;height:154px}
+.art>svg{position:absolute;height:100%;width:100%;inset:0}
+.emblem{width:72px;height:72px;border-radius:23px;background:white;display:grid;place-items:center;box-shadow:0 15px 26px -9px #11395642,0 0 0 1px #17191c0d;position:relative}
+form{padding:25px 24px 23px}
+h1{font-size:clamp(1.7rem,6.6vw,2rem);line-height:1.16;letter-spacing:-.035em;margin:0 0 10px}
+p{margin:0;color:#475569}
+label{display:block;font-weight:600;margin:24px 0 8px;font-size:.94rem}
+.field{position:relative}
+input,button{font:inherit;color:inherit}
+input{width:100%;border:1px solid #17191c50;background:white;padding:13px 48px 13px 15px;border-radius:14px;min-height:52px}
+button{border:none;cursor:pointer;background:none;display:grid;place-items:center;padding:0}
+button:focus-visible,input:focus{outline:3px solid #2563eb;outline-offset:2px}
+#reveal{position:absolute;top:50%;right:5px;transform:translateY(-50%);width:42px;height:42px;border-radius:13px;color:#475569}
+#reveal:hover{background:#f1f5ff}
+#reveal[aria-pressed=false] path:last-child{display:none}
+#submit{width:100%;background:#17191c;color:white;border-radius:99px;min-height:52px;font-weight:600;margin-top:22px;transition:background .16s}
+#submit:hover{background:#2563eb}
+#submit:disabled{cursor:wait;background:#475569}
+#error:not(:empty),noscript{display:block;color:#a8211c;font-size:.94rem;margin-top:12px}
+@media(max-width:420px){form{padding:22px 12px 14px}.art{height:125px}input{padding-left:10px;letter-spacing:-.03em}}
+@media(max-height:520px){main{padding:12px}.art{height:72px}.emblem{transform:scale(.7)}form{padding-block:14px}label{margin-top:12px}}
+</style>
+</head>
+<body>
+<main>
+<section>
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 420 154" fill="none" preserveAspectRatio="xMidYMid slice">
+<defs><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" stroke="#fff" stroke-opacity=".62"/></pattern><linearGradient id="line"><stop stop-color="#148bcd"/><stop offset=".46" stop-color="#2563eb"/><stop offset="1" stop-color="#6168fa"/></linearGradient></defs>
+<path fill="url(#grid)" d="M0 0H420V154H0z"/>
+<path d="M-5 112C29 112 46 62 77 62S120 100 149 100S185 75 213 75S245 85 275 85S315 40 349 40S385 63 425 20" stroke="url(#line)" stroke-width="3"/>
+<g fill="white" stroke-width="3"><circle cx="77" cy="62" r="5" stroke="#2076dd"/><circle cx="149" cy="100" r="5" stroke="#2466e7"/><circle cx="275" cy="85" r="5" stroke="#4064f2"/><circle cx="349" cy="40" r="5" stroke="#5366f7"/></g>
+</svg>
+<div class="emblem"><svg width="36" height="36" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><path d="M9 14V10a7 7 0 1 1 14 0v4"/><rect x="5" y="13" width="22" height="16" rx="5" fill="#17191c"/><path d="M16 20v3" stroke="#fff"/></svg></div>
+</div>
+<form autocomplete="off">
+<h1>Каталог команды</h1>
+<p>Введите общий пароль, чтобы открыть отчёт и поиск по обращениям.</p>
+<label for="password">Пароль команды</label>
+<div class="field">
+<input type="password" id="password" required autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="error">
+<button type="button" id="reveal" aria-label="Показать пароль" aria-pressed="false">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/><path d="M3 3l18 18"/></svg>
+</button>
+</div>
+<p id="error" role="alert"></p>
+<button id="submit" type="submit">Открыть каталог</button>
+<noscript>Для открытия отчёта включите JavaScript в браузере.</noscript>
+</form>
+</section>
+</main>
+<script type="application/json" id="envelope">__SEALED__</script>
+<script>
+(() => {
+  const input = document.getElementById('password')
+  const reveal = document.getElementById('reveal')
+  const submit = document.getElementById('submit')
+  const error = document.getElementById('error')
+  const bytes = s => Uint8Array.from(atob(s), c => c.charCodeAt(0))
+  reveal.onclick = () => {
+    const show = input.type === 'password'
+    input.type = show ? 'text' : 'password'
+    reveal.setAttribute('aria-pressed', String(show))
+    reveal.setAttribute('aria-label', show ? 'Скрыть пароль' : 'Показать пароль')
+  }
+  input.oninput = () => { error.textContent = '' }
+  document.querySelector('form').onsubmit = async event => {
+    event.preventDefault()
+    if (submit.disabled) return
+    if (!window.crypto?.subtle || !window.DecompressionStream) {
+      error.textContent = 'Откройте ссылку по HTTPS в актуальной версии браузера.'
+      return
+    }
+    error.textContent = ''
+    submit.disabled = true
+    submit.textContent = 'Открываем…'
+    try {
+      const sealed = JSON.parse(document.getElementById('envelope').textContent)
+      const password = new TextEncoder().encode(input.value.trim().toUpperCase())
+      const base = await crypto.subtle.importKey('raw', password, 'PBKDF2', false, ['deriveKey'])
+      const key = await crypto.subtle.deriveKey({name:'PBKDF2', hash:'SHA-256', salt:bytes(sealed.salt), iterations:sealed.iterations}, base, {name:'AES-GCM', length:256}, false, ['decrypt'])
+      const data = await crypto.subtle.decrypt({name:'AES-GCM', iv:bytes(sealed.iv)}, key, bytes(sealed.ciphertext))
+      input.value = ''
+      const stream = new Blob([data]).stream().pipeThrough(new DecompressionStream('gzip'))
+      const html = await new Response(stream).text()
+      const doc = new DOMParser().parseFromString(html, 'text/html')
+      const script = document.createElement('script')
+      script.textContent = doc.querySelector('script:not([type])').textContent
+      doc.querySelector('script:not([type])').remove()
+      document.getElementById('access-design').replaceWith(doc.querySelector('style'))
+      document.title = doc.title
+      document.body.replaceChildren(...doc.body.childNodes)
+      document.body.append(script)
+      window.addEventListener('pagehide', () => document.body.replaceChildren())
+      window.addEventListener('pageshow', event => { if (event.persisted) location.reload() })
+    } catch (e) {
+      error.textContent = e.name === 'OperationError' ? 'Пароль не подошёл. Проверьте его и попробуйте ещё раз.' : 'Не удалось прочитать отчёт. Обновите страницу.'
+      input.focus()
+      input.select()
+    } finally {
+      submit.disabled = false
+      submit.textContent = 'Открыть каталог'
+    }
+  }
+})()
+</script>
+</body>
+</html>
