@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/index.html
+!/docs/.nojekyll
+!/tools/
+!/tools/pack.mjs
+!/tools/access.html
+!/tools/test.mjs
